@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Minhas Tarefas</title>
+
+<!-- Fonte elegante -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+<!-- Importa o CSS separado -->
+<link rel="stylesheet" href="main.css">
+
+</head>
+<body>
+
+<div class="card">
+
+<!-- CABEÇALHO -->
+<div class="header">
+<h1>Minhas Tarefas</h1>
+
+<!-- botão para trocar tema -->
+<button class="theme-btn" id="themeBtn" onclick="toggleTheme()">🌙</button>
+</div>
+
+<!-- CAMPO DE ADICIONAR TAREFA -->
+<div class="input-row">
+
+<input
+type="text"
+id="taskInput"
+class="task-input"
+placeholder="Adicionar nova tarefa..."
+maxlength="100"
+onkeydown="handleKey(event)"
+>
+
+<button class="add-btn" onclick="addTask()">＋</button>
+
+</div>
+
+<!-- CONTADORES -->
+<div class="stats">
+
+<div class="stat">
+<div class="stat-number" id="pendingCount">0</div>
+<div class="stat-label">Pendentes</div>
+</div>
+
+<div class="stat">
+<div class="stat-number" id="doneCount">0</div>
+<div class="stat-label">Concluídas</div>
+</div>
+
+</div>
+
+<!-- LISTA -->
+<ul class="task-list" id="taskList">
+<li class="empty-msg" id="emptyMsg">
+Nenhuma tarefa ainda. Adicione uma acima!
+</li>
+</ul>
+
+<!-- RODAPÉ -->
+<div class="footer">
+<button class="clear-btn" onclick="clearDone()">
+Limpar concluídas
+</button>
+</div>
+
+</div>
+
+<!-- Importa o JavaScript separado -->
+<script src="app.js"></script>
+
+</body>
+</html>

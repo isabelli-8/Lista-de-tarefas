@@ -1,0 +1,301 @@
+/* ===============================
+   CORES DO TEMA CLARO (ROSA)
+=============================== */
+[data-theme="light"]{
+
+--bg-primary:#b46982;
+--bg-secondary:#d47387;
+--accent:#e91e63;
+--accent-soft:#a0536e;
+
+--text-primary:#411522;
+--text-secondary:#ad4d6e;
+
+--done-color:#c2748f;
+
+--input-bg:#fff5f7;
+
+--shadow:rgba(156, 11, 59, 0.15);
+
+}
+
+/* ===============================
+   TEMA ESCURO (VERDE MUSGO)
+=============================== */
+
+[data-theme="dark"]{
+
+--bg-primary:#1e2b1e;
+--bg-secondary:#253225;
+--accent:#6abf69;
+--accent-soft:#3a5c3a;
+
+--text-primary:#e8f5e9;
+--text-secondary:#a5d6a7;
+
+--done-color:#6a9c6a;
+
+--input-bg:#1a261a;
+
+--shadow:rgba(0,0,0,0.4);
+
+}
+
+/* RESET */
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+/* FUNDO DA PÁGINA */
+
+body{
+
+font-family:'DM Sans',sans-serif;
+
+background:var(--bg-primary);
+color:var(--text-primary);
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+min-height:100vh;
+
+transition:0.4s;
+
+padding:20px;
+
+}
+
+/* CARD CENTRAL */
+
+.card{
+
+background:var(--bg-secondary);
+
+padding:40px;
+
+border-radius:24px;
+
+max-width:520px;
+width:100%;
+
+box-shadow:0 20px 60px var(--shadow);
+
+}
+
+/* CABEÇALHO */
+
+.header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+margin-bottom:30px;
+
+}
+
+.header h1{
+
+font-family:'Playfair Display',serif;
+
+color:var(--accent);
+
+}
+
+/* BOTÃO TEMA */
+
+.theme-btn{
+
+width:44px;
+height:44px;
+
+border-radius:50%;
+
+border:none;
+
+background:var(--accent-soft);
+
+font-size:20px;
+
+cursor:pointer;
+
+}
+
+/* INPUT + BOTÃO */
+
+.input-row{
+
+display:flex;
+gap:10px;
+
+margin-bottom:20px;
+
+}
+
+.task-input{
+
+flex:1;
+
+padding:10px;
+
+border-radius:10px;
+
+border:2px solid var(--accent-soft);
+
+background:var(--input-bg);
+
+}
+
+.add-btn{
+
+background:var(--accent);
+
+border:none;
+
+border-radius:10px;
+
+color:white;
+
+font-size:18px;
+
+padding:10px 16px;
+
+cursor:pointer;
+
+}
+
+/* CONTADORES */
+
+.stats{
+
+display:flex;
+gap:10px;
+
+margin-bottom:20px;
+
+}
+
+.stat{
+
+flex:1;
+
+text-align:center;
+
+background:var(--accent-soft);
+
+padding:8px;
+
+border-radius:10px;
+
+}
+
+.stat-number{
+
+font-weight:bold;
+
+color:var(--accent);
+
+}
+
+/* LISTA */
+
+.task-list{
+
+list-style:none;
+
+display:flex;
+flex-direction:column;
+
+gap:8px;
+
+}
+
+/* ITEM DA TAREFA */
+
+.task-item{
+
+display:flex;
+align-items:center;
+
+gap:10px;
+
+padding:10px;
+
+border-radius:10px;
+
+background:var(--bg-primary);
+
+}
+
+/* TEXTO DA TAREFA */
+
+.task-text{
+
+flex:1;
+
+}
+
+/* TAREFA CONCLUÍDA */
+
+.task-item.done .task-text{
+
+text-decoration:line-through;
+
+color:var(--done-color);
+
+}
+
+/* BOTÃO DELETAR */
+
+.delete-btn{
+
+background:none;
+
+border:none;
+
+cursor:pointer;
+
+font-size:16px;
+
+color:var(--text-secondary);
+
+}
+
+/* MENSAGEM VAZIA */
+
+.empty-msg{
+
+text-align:center;
+
+opacity:0.7;
+
+}
+
+/* RODAPÉ */
+
+.footer{
+
+margin-top:20px;
+
+text-align:center;
+
+}
+
+.clear-btn{
+
+background:none;
+
+border:1px solid var(--accent-soft);
+
+padding:6px 12px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
